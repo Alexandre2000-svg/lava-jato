@@ -1,0 +1,4 @@
+LAVA JATO LUCÃO
+
+Abra o index.html no navegador ou publique esta pasta (GitHub Pages, Netlify ou Cloudflare Pages).
+Os dados ficam no aparelho de quem usa: faça backup em Marca e backup.
